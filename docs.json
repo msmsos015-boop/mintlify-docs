@@ -15,6 +15,7 @@
         "group": "Getting Started",
         "pages": [
           "index",
+          "index-2",
           "quickstart"
         ]
       }
