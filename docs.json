@@ -15,9 +15,13 @@
         "group": "Getting Started",
         "pages": [
           "index",
-          "quickstart"
+          "quickstart",
+          "AGENTS",
+          "untitled-page"
         ]
-      }
+      },
+      "untitled-page",
+      "index"
     ],
     "global": {
       "anchors": [
